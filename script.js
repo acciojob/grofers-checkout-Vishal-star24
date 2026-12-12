@@ -1,6 +1,6 @@
-const getSumBtn = document.createElement("button");
-getSumBtn.append("Get Total Price");
-document.body.appendChild(getSumBtn);
+// const getSumBtn = document.createElement("button");
+// getSumBtn.append("Get Total Price");
+// document.body.appendChild(getSumBtn);
 
 const getSum = () => {
 //Add your code here
@@ -24,6 +24,6 @@ const getSum = () => {
 	// const tbody = table.tBodies[0];
     tbody.appendChild(row);
 };
-
-getSumBtn.addEventListener("click", getSum);
+getSum();
+// getSumBtn.addEventListener("click", getSum);
 
