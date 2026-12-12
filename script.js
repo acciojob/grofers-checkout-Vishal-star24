@@ -9,9 +9,9 @@ const getSum = () => {
 	const cell1 = document.createElement("td");
 	const cell2 = document.createElement("td");
 
-	const prices = document.querySelectorAll(".price");
+	const price = document.querySelectorAll(".price");
 	let sum = 0;
-	prices.forEach((price) => {
+	price.forEach((price) => {
 		sum += Number(price.innerText);
 	});
 
