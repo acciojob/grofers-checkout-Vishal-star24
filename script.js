@@ -5,12 +5,7 @@ document.body.appendChild(getSumBtn);
 const getSum = () => {
 //Add your code here
 	const table = document.querySelector("table");
-	if (table.querySelector(".total-row")) {
-        return;
-    }
 	const row = document.createElement("tr");
-	row.className = "total-row";
-	
 	const cell1 = document.createElement("td");
 	const cell2 = document.createElement("td");
 
@@ -26,8 +21,8 @@ const getSum = () => {
 	row.appendChild(cell1);
 	row.appendChild(cell2);
 
-	const tbody = table.tBodies[0];
-    tbody.appendChild(row);
+	// const tbody = table.tBodies[0];
+    table.appendChild(row);
 };
 
 getSumBtn.addEventListener("click", getSum);
